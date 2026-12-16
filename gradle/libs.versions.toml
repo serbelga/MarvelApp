@@ -1,5 +1,5 @@
 [versions]
-androidCore = "1.19.1"
+androidCore = "1.20.0"
 androidGradlePlugin = "9.5.3"
 androidCompileSdk = "37"
 androidMinSdk = "24"
